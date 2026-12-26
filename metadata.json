@@ -1,0 +1,6 @@
+{
+  "name": "Paruthikode Unit",
+  "description": "Committee leaderboard, cabinet board, event scheduling with WhatsApp dispatch, income/expense ledger, and meeting minutes with attendance for Paruthikode Unit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

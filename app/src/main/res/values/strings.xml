@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Paruthikode Unit</string>
+    <string name="unit_header_title">PARUTHIKODE UNIT</string>
+    <string name="unit_header_subtitle">SSF Committee Hub</string>
+
+    <string name="nav_board">Board</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_team">Team</string>
+    <string name="nav_accounts">Accounts</string>
+    <string name="nav_minutes">Minutes</string>
+
+    <string name="role_president">President</string>
+    <string name="role_secretary">Secretary</string>
+    <string name="role_treasurer">Treasurer</string>
+    <string name="role_member">Member</string>
+
+    <string name="cabinet_board_title">Cabinet Board</string>
+    <string name="cabinet_board_subtitle">President, Secretary &amp; Treasurer</string>
+    <string name="cabinet_locked">View Only</string>
+    <string name="cabinet_unlocked">Cabinet Access</string>
+    <string name="cabinet_only_notice">Only the Cabinet Board (President, Secretary, Treasurer) can add, edit, or delete income &amp; expense records.</string>
+
+    <string name="events_upcoming">Upcoming</string>
+    <string name="events_scheduled">Scheduled</string>
+    <string name="events_completed">Completed</string>
+
+    <string name="accounts_title">Income &amp; Expense</string>
+    <string name="accounts_subtitle">Unit Financial Ledger</string>
+    <string name="income_label">Income</string>
+    <string name="expense_label">Expense</string>
+    <string name="balance_label">Net Balance</string>
+
+    <string name="minutes_title">Minutes</string>
+    <string name="minutes_subtitle">Meeting Records &amp; Attendance</string>
+    <string name="attendance_required">Attendance Applicable</string>
+    <string name="attendance_not_required">No Attendance</string>
+
+    <string name="leaderboard_title">Leaderboard</string>
+    <string name="leaderboard_subtitle">Committee Members &amp; Rankings</string>
+    <string name="whatsapp_connect">Connect WhatsApp</string>
+    <string name="whatsapp_connected">WhatsApp Connected</string>
+    <string name="whatsapp_not_found">WhatsApp could not be opened on this device. Message copied/ready to share.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share_whatsapp">Share via WhatsApp</string>
+</resources>
